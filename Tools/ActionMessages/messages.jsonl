@@ -1,0 +1,350 @@
+{"id": "timer-01", "group": "timer", "now": "idle", "said": "ok so the gel's running, can you give me like thirty minutes on that", "do": [{"intent": "startNamedTimer", "expect": {"name": "gel", "duration": "1800 s"}}]}
+{"id": "timer-02", "group": "timer", "now": "idle", "said": "timer. twelve minutes. pcr cleanup.", "do": [{"intent": "startNamedTimer", "expect": {"name": "pcr cleanup", "duration": "720 s"}}]}
+{"id": "timer-03", "group": "timer", "now": "idle", "said": "uh can you um set a, set a timer for the stain, twenty minutes", "do": [{"intent": "startNamedTimer", "expect": {"name": "stain", "duration": "1200 s"}}]}
+{"id": "timer-04", "group": "timer", "now": "idle", "said": "I need an hour and a half on the transfer", "do": [{"intent": "startNamedTimer", "expect": {"name": "transfer", "duration": "5400 s"}}]}
+{"id": "timer-05", "group": "timer", "now": "idle", "said": "set ten no wait fifteen minutes for the blocking step", "do": [{"intent": "startNamedTimer", "expect": {"name": ["blocking", "blocking step"], "duration": "900 s"}}]}
+{"id": "timer-06", "group": "timer", "now": "idle", "said": "half an hour for the digest please", "do": [{"intent": "startNamedTimer", "expect": {"name": "digest", "duration": "1800 s"}}]}
+{"id": "timer-07", "group": "timer", "now": "idle", "said": "ninety seconds heat shock go", "do": [{"intent": "startNamedTimer", "expect": {"name": "heat shock", "duration": "90 s"}}]}
+{"id": "timer-08", "group": "timer", "now": "idle", "said": "could you count down forty-five seconds for me", "do": [{"intent": "startNamedTimer", "expect": {"duration": "45 s"}}]}
+{"id": "timer-09", "group": "timer", "now": "idle", "said": "start timing the ligation, it needs sixteen hours", "do": [{"intent": "startNamedTimer", "expect": {"name": "ligation", "duration": "57600 s"}}]}
+{"id": "timer-10", "group": "timer", "now": "idle", "said": "spin's going for five, set a timer", "do": [], "ask": "unit of five"}
+{"id": "timer-11", "group": "timer", "now": "idle", "said": "set a timer for the gel", "do": [{"intent": "startNamedTimer", "expect": {"name": "gel"}}], "ask": "duration"}
+{"id": "timer-12", "group": "timer", "now": "idle", "said": "can you do two and a half minutes for the elution", "do": [{"intent": "startNamedTimer", "expect": {"name": "elution", "duration": "150 s"}}]}
+{"id": "timer-13", "group": "timer", "now": "gel", "said": "another one for the wash, five minutes", "do": [{"intent": "startNamedTimer", "expect": {"name": "wash", "duration": "300 s"}}]}
+{"id": "timer-14", "group": "timer", "now": "gel", "said": "also start one for ten minutes for the ladder to thaw", "do": [{"intent": "startNamedTimer", "expect": {"name": ["ladder", "ladder to thaw", "ladder thaw"], "duration": "600 s"}}]}
+{"id": "timer-15", "group": "timer", "now": "two", "said": "one more timer, call it plates, an hour", "do": [{"intent": "startNamedTimer", "expect": {"name": "plates", "duration": "3600 s"}}]}
+{"id": "timer-16", "group": "timer", "now": "idle", "said": "hey erlen buddy my hands are full can you run a quarter of an hour on the lysis", "do": [{"intent": "startNamedTimer", "expect": {"name": "lysis", "duration": "900 s"}}]}
+{"id": "timer-17", "group": "timer", "now": "idle", "said": "timer three minutes thirty", "do": [{"intent": "startNamedTimer", "expect": {"duration": "210 s"}}]}
+{"id": "timer-18", "group": "timer", "now": "idle", "said": "I'm putting the tubes on ice now so give me ten minutes from now", "do": [{"intent": "startNamedTimer", "expect": {"name": ["ice", "tubes on ice", "tubes"], "duration": "600 s"}}]}
+{"id": "timer-19", "group": "timer", "now": "idle", "said": "5 min spin timer", "do": [{"intent": "startNamedTimer", "expect": {"name": "spin", "duration": "300 s"}}]}
+{"id": "timer-20", "group": "timer", "now": "idle", "said": "let me know when twenty five minutes are up", "do": [{"intent": "startNamedTimer", "expect": {"duration": "1500 s"}}]}
+{"id": "timer-21", "group": "timer", "now": "idle", "said": "twenty minutes for the first wash and ten for the second", "do": [{"intent": "startTimers", "expect": {"timers": [["first wash", "1200 s"], ["second wash", "600 s"]]}}]}
+{"id": "timer-22", "group": "timer", "now": "idle", "said": "gel timer forty no thirty five minutes", "do": [{"intent": "startNamedTimer", "expect": {"name": "gel", "duration": "2100 s"}}]}
+{"id": "timer-23", "group": "timer", "now": "idle", "said": "do the incubation timer, one hour ten minutes", "do": [{"intent": "startNamedTimer", "expect": {"name": "incubation", "duration": "4200 s"}}]}
+{"id": "timer-24", "group": "timer", "now": "idle", "said": "can we get a timer going for the uh the thing on the shaker, forty minutes", "do": [{"intent": "startNamedTimer", "expect": {"name": ["shaker", "thing on the shaker"], "duration": "2400 s"}}]}
+{"id": "timer-25", "group": "timer", "now": "idle", "said": "start a timer for a bit", "do": [{"intent": "startNamedTimer", "expect": {}}], "ask": "duration"}
+{"id": "timer-26", "group": "timer", "now": "idle", "said": "set a timer for either twenty or thirty minutes I can't remember", "do": [], "ask": "which duration"}
+{"id": "timer-27", "group": "timer", "now": "run", "said": "I want my own timer for this one, eight minutes", "do": [{"intent": "startNamedTimer", "expect": {"duration": "480 s"}}]}
+{"id": "timer-28", "group": "timer", "now": "idle", "said": "seventy two hours on the selection plates", "do": [{"intent": "startNamedTimer", "expect": {"name": "selection plates", "duration": "259200 s"}}]}
+{"id": "timer-29", "group": "timer", "now": "idle", "said": "set a timer for minus five minutes", "do": [], "ask": "duration"}
+{"id": "timer-30", "group": "timer", "now": "idle", "said": "time me", "do": [], "ask": "count up or a duration"}
+{"id": "running-01", "group": "running", "now": "gel", "said": "kill the gel timer", "do": [{"intent": "stopTimer", "expect": {"name": "gel"}}]}
+{"id": "running-02", "group": "running", "now": "gel", "said": "ok you can stop that timer now", "do": [{"intent": "stopTimer", "expect": {"name": ["gel", null]}}]}
+{"id": "running-03", "group": "running", "now": "two", "said": "stop the wash one", "do": [{"intent": "stopTimer", "expect": {"name": "wash"}}]}
+{"id": "running-04", "group": "running", "now": "two", "said": "stop the timer", "do": [], "ask": "which timer"}
+{"id": "running-05", "group": "running", "now": "two", "said": "the wash is done early so turn that timer off", "do": [{"intent": "stopTimer", "expect": {"name": "wash"}}]}
+{"id": "running-06", "group": "running", "now": "two", "said": "stop the stain timer", "do": [], "ask": "no stain timer is running"}
+{"id": "running-07", "group": "running", "now": "gel", "said": "cancel the PCR timer", "do": [], "ask": "no PCR timer is running"}
+{"id": "running-08", "group": "running", "now": "two", "said": "turn them both off", "do": [{"intent": "stopTimer", "expect": {"name": "gel"}}, {"intent": "stopTimer", "expect": {"name": "wash"}}]}
+{"id": "running-09", "group": "running", "now": "two", "said": "stop everything except the gel", "do": [{"intent": "stopTimer", "expect": {"name": "wash"}}]}
+{"id": "running-10", "group": "running", "now": "two", "said": "pause the gel for a sec, power went out", "do": [{"intent": "pauseTimer", "expect": {"name": "gel"}}]}
+{"id": "running-11", "group": "running", "now": "gel", "said": "hold the timer I have to reload a lane", "do": [{"intent": "pauseTimer", "expect": {"name": ["gel", null]}}]}
+{"id": "running-12", "group": "running", "now": "paused", "said": "ok gel's back on, keep the timer going", "do": [{"intent": "resumeTimer", "expect": {"name": ["gel", null]}}]}
+{"id": "running-13", "group": "running", "now": "paused", "said": "unpause", "do": [{"intent": "resumeTimer", "expect": {"name": ["gel", null]}}]}
+{"id": "running-14", "group": "running", "now": "two", "said": "how's the gel doing on time", "do": [{"intent": "timeLeft", "expect": {"name": "gel"}}]}
+{"id": "running-15", "group": "running", "now": "two", "said": "how long have I got on both", "do": [{"intent": "timeLeft", "expect": {}}]}
+{"id": "running-16", "group": "running", "now": "two", "said": "is the wash nearly done", "do": [{"intent": "timeLeft", "expect": {"name": "wash"}}]}
+{"id": "running-17", "group": "running", "now": "two", "said": "which one goes off first", "do": [{"intent": "timeLeft", "expect": {}}]}
+{"id": "running-18", "group": "running", "now": "two", "said": "do I have time to get coffee before the wash is up", "do": [{"intent": "timeLeft", "expect": {"name": "wash"}}]}
+{"id": "running-19", "group": "running", "now": "gel", "said": "what's the gel at", "do": [{"intent": "timeLeft", "expect": {"name": "gel"}}]}
+{"id": "running-20", "group": "running", "now": "two", "said": "stop the gel gel timer", "do": [{"intent": "stopTimer", "expect": {"name": "gel"}}]}
+{"id": "running-21", "group": "running", "now": "two", "said": "stop the gel, I mean the wash", "do": [{"intent": "stopTimer", "expect": {"name": "wash"}}]}
+{"id": "running-22", "group": "running", "now": "two", "said": "don't stop the gel, stop the wash", "do": [{"intent": "stopTimer", "expect": {"name": "wash"}}]}
+{"id": "running-23", "group": "running", "now": "two", "said": "leave the wash running but kill the gel one", "do": [{"intent": "stopTimer", "expect": {"name": "gel"}}]}
+{"id": "running-24", "group": "running", "now": "idle", "said": "stop the timer", "do": [], "ask": "nothing is running"}
+{"id": "running-25", "group": "running", "now": "gel", "said": "stop", "do": [], "ask": "the timer or Erlen talking"}
+{"id": "running-26", "group": "running", "now": "two", "said": "cancel the gel note", "do": []}
+{"id": "running-27", "group": "running", "now": "two", "said": "delete the one with four minutes left", "do": [{"intent": "stopTimer", "expect": {"name": "wash"}}]}
+{"id": "running-28", "group": "running", "now": "gel", "said": "is there a timer running", "do": [{"intent": "timeLeft", "expect": {}}]}
+{"id": "running-29", "group": "running", "now": "gel", "said": "restart the gel timer", "do": [], "ask": "start over from 30 minutes"}
+{"id": "running-30", "group": "running", "now": "two", "said": "pause everything", "do": [{"intent": "pauseTimer", "expect": {}}]}
+{"id": "fix-01", "group": "fix", "now": "gel", "said": "no, make it 40", "do": [{"intent": "correct", "expect": {"text": "40"}}]}
+{"id": "fix-02", "group": "fix", "now": "gel", "said": "sorry I said thirty I meant thirteen", "do": [{"intent": "correct", "expect": {"text": "thirteen"}}]}
+{"id": "fix-03", "group": "fix", "now": "gel", "said": "no wait, make it, uh, forty five minutes", "do": [{"intent": "correct", "expect": {"text": "forty five minutes"}}]}
+{"id": "fix-04", "group": "fix", "now": "gel", "said": "actually it's a protein gel, call it that", "do": [{"intent": "correct", "expect": {"text": "protein gel"}}]}
+{"id": "fix-05", "group": "fix", "now": "calc", "said": "no, the stock's a hundred migs per mil", "do": [{"intent": "correct", "expect": {"text": ["a hundred migs per mil", "the stock's a hundred migs per mil"]}}]}
+{"id": "fix-06", "group": "fix", "now": "calc", "said": "that should've been 500 mL not 250", "do": [{"intent": "correct", "expect": {"text": ["500 mL not 250", "500 mL"]}}]}
+{"id": "fix-07", "group": "fix", "now": "calc", "said": "wrong antibiotic, it's carb", "do": [{"intent": "correct", "expect": {"text": ["carb", "it's carb"]}}]}
+{"id": "fix-08", "group": "fix", "now": "calc", "said": "not kan, chlor", "do": [{"intent": "correct", "expect": {"text": "chlor"}}]}
+{"id": "fix-09", "group": "fix", "now": "note", "said": "lane five not lane four", "do": [{"intent": "correct", "expect": {"text": ["lane five not lane four", "lane five"]}}]}
+{"id": "fix-10", "group": "fix", "now": "note", "said": "change four to five in that", "do": [{"intent": "correct", "expect": {"text": ["four to five", "five"]}}]}
+{"id": "fix-11", "group": "fix", "now": "note", "said": "I meant streaked, not smeared", "do": [{"intent": "correct", "expect": {"text": ["streaked, not smeared", "streaked"]}}]}
+{"id": "fix-12", "group": "fix", "now": "gel", "said": "nah thirty's too long, do twenty", "do": [{"intent": "correct", "expect": {"text": "twenty"}}]}
+{"id": "fix-13", "group": "fix", "now": "gel", "said": "change it to something shorter", "do": [], "ask": "new length"}
+{"id": "fix-14", "group": "fix", "now": "calc", "said": "no fifteen", "do": [], "ask": "which value is fifteen"}
+{"id": "fix-15", "group": "fix", "now": "calc", "said": "no, fifteen milliliters", "do": [{"intent": "correct", "expect": {"text": "fifteen milliliters"}}]}
+{"id": "fix-16", "group": "fix", "now": "gel", "said": "hang on, that's wrong", "do": [], "ask": "what to change"}
+{"id": "fix-17", "group": "fix", "now": "note", "said": "no that's not what I said", "do": [], "ask": "what the note should say"}
+{"id": "fix-18", "group": "fix", "now": "gel", "said": "forty. four zero.", "do": [{"intent": "correct", "expect": {"text": ["forty", "forty. four zero"]}}]}
+{"id": "fix-19", "group": "fix", "now": "calc", "said": "sorry, micrograms per mil, fifty, not milligrams", "do": [], "ask": "target or stock"}
+{"id": "fix-20", "group": "fix", "now": "gel", "said": "no that's right, leave it", "do": []}
+{"id": "fix-21", "group": "fix", "now": "calc", "said": "no no that looks good", "do": []}
+{"id": "fix-22", "group": "fix", "now": "gel", "said": "wait", "do": []}
+{"id": "fix-23", "group": "fix", "now": "calc", "said": "oh no", "do": []}
+{"id": "fix-24", "group": "fix", "now": "two", "said": "no, I was talking to Sam", "do": []}
+{"id": "undo-01", "group": "undo", "now": "note", "said": "undo that", "do": [{"intent": "command", "expect": {"command": "undo"}}]}
+{"id": "undo-02", "group": "undo", "now": "gel", "said": "oops take that back", "do": [{"intent": "command", "expect": {"command": "undo"}}]}
+{"id": "undo-03", "group": "undo", "now": "note", "said": "scratch that", "do": [{"intent": "command", "expect": {"command": "undo"}}]}
+{"id": "undo-04", "group": "undo", "now": "gel", "said": "never mind, get rid of the one you just made", "do": [{"intent": "command", "expect": {"command": "undo"}}]}
+{"id": "undo-05", "group": "undo", "now": "calc", "said": "I didn't mean that, take it out", "do": [{"intent": "command", "expect": {"command": "undo"}}]}
+{"id": "undo-06", "group": "undo", "now": "note", "said": "can you delete that last note", "do": [{"intent": "command", "expect": {"command": "undo"}}]}
+{"id": "undo-07", "group": "undo", "now": "note", "said": "ugh no, unsave that", "do": [{"intent": "command", "expect": {"command": "undo"}}]}
+{"id": "undo-08", "group": "undo", "now": "run", "said": "I didn't finish that step, put it back", "do": [{"intent": "command", "expect": {"command": "reopen"}}]}
+{"id": "undo-09", "group": "undo", "now": "two", "said": "yeah no, undo that last thing", "do": [{"intent": "command", "expect": {"command": "undo"}}]}
+{"id": "undo-10", "group": "undo", "now": "note", "said": "don't undo it", "do": []}
+{"id": "undo-11", "group": "undo", "now": "note", "said": "is there a way to undo things", "do": []}
+{"id": "undo-12", "group": "undo", "now": "gel", "said": "I had to undo the clamps on the gel box", "do": []}
+{"id": "undo-13", "group": "undo", "now": "note", "said": "take it back to the four degree", "do": []}
+{"id": "undo-14", "group": "undo", "now": "calc", "said": "can you order me the reverse primer", "do": []}
+{"id": "undo-15", "group": "undo", "now": "run", "said": "scratch plate assay is tomorrow", "do": []}
+{"id": "undo-16", "group": "undo", "now": "two", "said": "stop the gel timer", "do": [{"intent": "stopTimer", "expect": {"name": "gel"}}]}
+{"id": "undo-17", "group": "undo", "now": "two", "said": "stop the wash timer please", "do": [{"intent": "stopTimer", "expect": {"name": "wash"}}]}
+{"id": "undo-18", "group": "undo", "now": "two", "said": "never mind the wash, how long on the gel", "do": [{"intent": "timeLeft", "expect": {"name": "gel"}}]}
+{"id": "undo-19", "group": "undo", "now": "run", "said": "the last person left the rotor in reverse", "do": []}
+{"id": "undo-20", "group": "undo", "now": "note", "said": "last lane was the ladder", "do": []}
+{"id": "undo-21", "group": "undo", "now": "run", "said": "what was the last thing I did", "do": [{"intent": "command", "expect": {"command": "lastEntry"}}]}
+{"id": "undo-22", "group": "undo", "now": "gel", "said": "she wants me to take back what I said in lab meeting", "do": []}
+{"id": "undo-23", "group": "undo", "now": "note", "said": "delete all my notes", "do": [], "ask": "deleting all notes"}
+{"id": "undo-24", "group": "undo", "now": "two", "said": "forget it", "do": []}
+{"id": "note-01", "group": "note", "now": "idle", "said": "write down that the lysate was super viscous", "do": [{"intent": "note", "expect": {"text": "the lysate was super viscous"}}]}
+{"id": "note-02", "group": "note", "now": "run", "said": "note to self, use the wide bore tips next time", "do": [{"intent": "note", "expect": {"text": "use the wide bore tips next time"}}]}
+{"id": "note-03", "group": "note", "now": "gel", "said": "make a note, gel ran at 90 volts instead of 120", "do": [{"intent": "note", "expect": {"text": "gel ran at 90 volts instead of 120"}}]}
+{"id": "note-04", "group": "note", "now": "run", "said": "jot down pellet looked kinda pink", "do": [{"intent": "note", "expect": {"text": "pellet looked kinda pink"}}]}
+{"id": "note-05", "group": "note", "now": "idle", "said": "add a note: undo the seal before the spin", "do": [{"intent": "note", "expect": {"text": "undo the seal before the spin"}}]}
+{"id": "note-06", "group": "note", "now": "two", "said": "note that I should stop the gel ten minutes early next time", "do": [{"intent": "note", "expect": {"text": "I should stop the gel ten minutes early next time"}}]}
+{"id": "note-07", "group": "note", "now": "idle", "said": "note start a timer earlier when using the old thermocycler", "do": [{"intent": "note", "expect": {"text": "start a timer earlier when using the old thermocycler"}}]}
+{"id": "note-08", "group": "note", "now": "run", "said": "put in the log that tube three cracked, um, cracked in the rotor", "do": [{"intent": "note", "expect": {"text": "tube three cracked, um, cracked in the rotor"}}]}
+{"id": "note-09", "group": "note", "now": "idle", "said": "remember the blue rack is Priya's", "do": [{"intent": "note", "expect": {"text": "the blue rack is Priya's"}}]}
+{"id": "note-10", "group": "note", "now": "idle", "said": "can you take a note", "do": [{"intent": "note", "expect": {"text": ""}}]}
+{"id": "note-11", "group": "note", "now": "run", "said": "for the record I added 5 microliters of enzyme not 2", "do": [{"intent": "note", "expect": {"text": "I added 5 microliters of enzyme not 2"}}]}
+{"id": "note-12", "group": "note", "now": "run", "said": "note OD was point six two at eleven fifteen", "do": [{"intent": "note", "expect": {"text": "OD was point six two at eleven fifteen"}}]}
+{"id": "note-13", "group": "note", "now": "idle", "said": "ask my PI whether we're repeating the western", "do": [{"intent": "jot", "expect": {"for": "question", "text": "whether we're repeating the western"}}]}
+{"id": "note-14", "group": "note", "now": "idle", "said": "I gotta ask my PI about authorship at some point, put that on the list", "do": [{"intent": "jot", "expect": {"for": "question", "text": "about authorship"}}]}
+{"id": "note-15", "group": "note", "now": "run", "said": "question for my PI, is 0.1 percent tween too harsh", "do": [{"intent": "jot", "expect": {"for": "question", "text": "is 0.1 percent tween too harsh"}}]}
+{"id": "note-16", "group": "note", "now": "idle", "said": "what was I gonna ask my PI", "do": [{"intent": "readQuestions", "expect": {}}]}
+{"id": "note-17", "group": "note", "now": "idle", "said": "brain dump, ok so the ladder's low and I think lane two is overloaded and I never labeled the falcon tubes", "do": [{"intent": "jot", "expect": {"for": "dump", "text": "ok so the ladder's low and I think lane two is overloaded and I never labeled the falcon tubes"}}]}
+{"id": "note-18", "group": "note", "now": "idle", "said": "let me ramble for a minute", "do": [{"intent": "jot", "expect": {"for": "dump", "text": ""}}]}
+{"id": "note-19", "group": "note", "now": "run", "said": "write down what I just did", "do": [], "ask": "what the note should say"}
+{"id": "note-20", "group": "note", "now": "note", "said": "add to that note, lane five too", "do": [], "ask": "add to the note or save a new one"}
+{"id": "note-21", "group": "note", "now": "idle", "said": "my notes are a mess", "do": []}
+{"id": "note-22", "group": "note", "now": "idle", "said": "did I write anything about lane four", "do": []}
+{"id": "note-23", "group": "note", "now": "idle", "said": "on a sticky note I had 42 degrees", "do": []}
+{"id": "note-24", "group": "note", "now": "run", "said": "noted", "do": []}
+{"id": "note-25", "group": "note", "now": "idle", "said": "my PI asked about the western again", "do": []}
+{"id": "note-26", "group": "note", "now": "two", "said": "note the gel timer is for Ana's gel, not mine", "do": [{"intent": "note", "expect": {"text": "the gel timer is for Ana's gel, not mine"}}]}
+{"id": "step-01", "group": "step", "now": "run", "said": "alright that's done what's next", "do": [{"intent": "command", "expect": {"command": "next"}}]}
+{"id": "step-02", "group": "step", "now": "run", "said": "done, next one", "do": [{"intent": "command", "expect": {"command": "next"}}]}
+{"id": "step-03", "group": "step", "now": "run", "said": "go back one", "do": [{"intent": "command", "expect": {"command": "back"}}]}
+{"id": "step-04", "group": "step", "now": "run", "said": "read that to me again slower", "do": [{"intent": "command", "expect": {"command": "repeatStep"}}]}
+{"id": "step-05", "group": "step", "now": "run", "said": "wait what am I supposed to be doing", "do": [{"intent": "command", "expect": {"command": "readStep"}}]}
+{"id": "step-06", "group": "step", "now": "run", "said": "what step am I on", "do": [{"intent": "command", "expect": {"command": "whereWasI"}}]}
+{"id": "step-07", "group": "step", "now": "run", "said": "we can skip this, the columns are already equilibrated", "do": [{"intent": "command", "expect": {"command": "skip"}}]}
+{"id": "step-08", "group": "step", "now": "run", "said": "how long does this one take", "do": [{"intent": "command", "expect": {"command": "stepTime"}}]}
+{"id": "step-09", "group": "step", "now": "run", "said": "start the timer for this step", "do": [{"intent": "command", "expect": {"command": "stepTimer"}}]}
+{"id": "step-10", "group": "step", "now": "run", "said": "what comes after this", "do": [{"intent": "command", "expect": {"command": "whatsNext"}}]}
+{"id": "step-11", "group": "step", "now": "run", "said": "am I on the last step", "do": []}
+{"id": "step-12", "group": "step", "now": "run", "said": "how many steps are left", "do": []}
+{"id": "step-13", "group": "step", "now": "run", "said": "is the next step the spin", "do": []}
+{"id": "step-14", "group": "step", "now": "run", "said": "the next tube is empty", "do": []}
+{"id": "step-15", "group": "step", "now": "run", "said": "last time I skipped this step and it was fine", "do": []}
+{"id": "step-16", "group": "step", "now": "run", "said": "should I skip this step", "do": []}
+{"id": "step-17", "group": "step", "now": "run", "said": "do I really need to do this one", "do": []}
+{"id": "step-18", "group": "step", "now": "run", "said": "I'm almost done with this step", "do": []}
+{"id": "step-19", "group": "step", "now": "run", "said": "not done yet", "do": []}
+{"id": "step-20", "group": "step", "now": "run", "said": "next week I'm doing the maxiprep", "do": []}
+{"id": "step-21", "group": "step", "now": "run", "said": "ok finish up, I'm done with the whole protocol", "do": [{"intent": "command", "expect": {"command": "finishRun"}}]}
+{"id": "step-22", "group": "step", "now": "run", "said": "when will I be finished", "do": [{"intent": "command", "expect": {"command": "finishTime"}}]}
+{"id": "step-23", "group": "step", "now": "run", "said": "I gotta run, hold my spot", "do": [{"intent": "command", "expect": {"command": "holdPlace"}}]}
+{"id": "step-24", "group": "step", "now": "run", "said": "I think I messed up", "do": [{"intent": "command", "expect": {"command": "wentWrong"}}]}
+{"id": "step-25", "group": "step", "now": "idle", "said": "let's do the miniprep", "do": [{"intent": "startProtocol", "expect": {"name": "miniprep"}}]}
+{"id": "step-26", "group": "step", "now": "idle", "said": "pull up colony pcr and start it", "do": [{"intent": "startProtocol", "expect": {"name": "colony pcr"}}]}
+{"id": "step-27", "group": "step", "now": "idle", "said": "I did a miniprep this morning", "do": []}
+{"id": "step-28", "group": "step", "now": "idle", "said": "how does a miniprep even work", "do": []}
+{"id": "step-29", "group": "step", "now": "idle", "said": "start the thing I did last time", "do": [], "ask": "which protocol"}
+{"id": "step-30", "group": "step", "now": "run", "said": "go to step six", "do": [], "ask": "jumping ahead three steps"}
+{"id": "step-31", "group": "step", "now": "run", "said": "back in a sec", "do": []}
+{"id": "step-32", "group": "step", "now": "run", "said": "skip the small talk", "do": []}
+{"id": "math-01", "group": "math", "now": "idle", "said": "how much kan do I put in 250 mils, my stock is 50 migs per mil and I want 50 mikes per mil", "do": [{"intent": "calculate", "expect": {"kind": "workingConcentration", "reagent": "kanamycin", "stockConcentration": "50 mg/mL", "targetConcentration": "50 µg/mL", "finalVolume": "250 mL"}}]}
+{"id": "math-02", "group": "math", "now": "idle", "said": "I've got 5 molar NaCl and need 200 mL at 150 millimolar", "do": [{"intent": "calculate", "expect": {"kind": "dilution", "reagent": "sodium chloride", "stockConcentration": "5 M", "targetConcentration": "150 mM", "finalVolume": "200 mL"}}]}
+{"id": "math-03", "group": "math", "now": "idle", "said": "pouring a 1.5 percent gel, 60 mils, how much agarose", "do": [{"intent": "calculate", "expect": {"kind": "agaroseGel", "percent": "1.5 % w/v", "volume": "60 mL"}}]}
+{"id": "math-04", "group": "math", "now": "idle", "said": "agarose for a two percent", "do": [{"intent": "calculate", "expect": {"kind": "agaroseGel", "percent": "2 % w/v"}}], "ask": "volume"}
+{"id": "math-05", "group": "math", "now": "idle", "said": "need a liter of ten percent SDS how many grams", "do": [{"intent": "calculate", "expect": {"kind": "percentSolution", "reagent": "SDS", "percent": "10 % w/v", "volume": "1 L"}}]}
+{"id": "math-06", "group": "math", "now": "idle", "said": "what's ten thousand rpm in g on the little rotor", "do": [{"intent": "calculate", "expect": {"kind": "centrifuge", "speed": "10000 rpm"}}], "ask": "rotor radius"}
+{"id": "math-07", "group": "math", "now": "idle", "said": "radius is 8.4 centimeters and it says 3000 g, what rpm is that", "do": [{"intent": "calculate", "expect": {"kind": "centrifuge", "force": "3000 × g", "rotorRadius": "8.4 cm"}}]}
+{"id": "math-08", "group": "math", "now": "idle", "said": "culture's at 1.8, I want 0.1 in 25 mils", "do": [{"intent": "calculate", "expect": {"kind": "cultureDensity", "opticalDensity": "1.8 OD600", "targetOpticalDensity": "0.1 OD600", "finalVolume": "25 mL"}}]}
+{"id": "math-09", "group": "math", "now": "idle", "said": "grams of sodium chloride for half a liter of 2 molar", "do": [{"intent": "calculate", "expect": {"kind": "molarity", "reagent": "sodium chloride", "concentration": "2 M", "volume": "500 mL"}}]}
+{"id": "math-10", "group": "math", "now": "idle", "said": "how much IPTG for 50 mils", "do": [{"intent": "calculate", "expect": {"kind": "workingConcentration", "reagent": "IPTG", "finalVolume": "50 mL"}}], "ask": "stock concentration"}
+{"id": "math-11", "group": "math", "now": "idle", "said": "make me 10 mL of 1x from the 50x TAE", "do": [{"intent": "calculate", "expect": {"kind": "dilution", "reagent": "TAE", "stockConcentration": "50 X", "targetConcentration": "1 X", "finalVolume": "10 mL"}}]}
+{"id": "math-12", "group": "math", "now": "idle", "said": "I have 25 nanomoles of primer dry, what do I add for 100 micromolar", "do": [{"intent": "calculate", "expect": {"kind": "primerResuspension", "amount": "25 nmol", "targetConcentration": "100 µM"}}]}
+{"id": "math-13", "group": "math", "now": "idle", "said": "went from 0.1 to 0.8 in two hours, how fast is it doubling", "do": [{"intent": "calculate", "expect": {"kind": "growth", "firstReading": "0.1 OD600", "secondReading": "0.8 OD600", "elapsedTime": ["120 min", "2 h", "7200 s"]}}]}
+{"id": "math-14", "group": "math", "now": "idle", "said": "dilute 1 millimolar down to 5 millimolar in ten mils", "do": [], "ask": "target is stronger than the stock"}
+{"id": "math-15", "group": "math", "now": "calc", "said": "same thing for 500 mils", "do": [{"intent": "repeatCalculation", "expect": {"volume": "500 mL"}}]}
+{"id": "math-16", "group": "math", "now": "calc", "said": "and for a liter", "do": [{"intent": "repeatCalculation", "expect": {"volume": "1 L"}}]}
+{"id": "math-17", "group": "math", "now": "asked", "said": "sixty mils", "do": [{"intent": "calculate", "expect": {"kind": "agaroseGel", "percent": "1.5 % w/v", "volume": "60 mL"}}]}
+{"id": "math-18", "group": "math", "now": "asked", "said": "uh the small tray so, like, forty", "do": [], "ask": "unit of forty"}
+{"id": "math-19", "group": "math", "now": "asked", "said": "I don't know yet, start a five minute timer first", "do": [{"intent": "startNamedTimer", "expect": {"duration": "300 s"}}]}
+{"id": "math-20", "group": "math", "now": "asked", "said": "sixty minutes", "do": [], "ask": "volume, that was a time"}
+{"id": "math-21", "group": "math", "now": "asked", "said": "forget it I'll do it by hand", "do": [{"intent": "command", "expect": {"command": "cancel"}}]}
+{"id": "math-22", "group": "math", "now": "idle", "said": "I put in 5 mikes of kan", "do": []}
+{"id": "math-23", "group": "math", "now": "idle", "said": "is fifty mikes a lot", "do": []}
+{"id": "math-24", "group": "math", "now": "idle", "said": "how much kan did I use yesterday", "do": []}
+{"id": "math-25", "group": "math", "now": "idle", "said": "add 50 microliters of enzyme to each tube", "do": []}
+{"id": "math-26", "group": "math", "now": "idle", "said": "how much amp for 200 mL", "do": [{"intent": "calculate", "expect": {"kind": "workingConcentration", "reagent": "ampicillin", "finalVolume": "200 mL"}}], "ask": "stock concentration"}
+{"id": "math-27", "group": "math", "now": "idle", "said": "how much of the green stuff for 10 mils", "do": [], "ask": "which reagent"}
+{"id": "math-28", "group": "math", "now": "idle", "said": "fifty mikes per mil of amp in a hundred mils, stock's a hundred migs, wait no, fifty migs per mil", "do": [{"intent": "calculate", "expect": {"kind": "workingConcentration", "reagent": "ampicillin", "targetConcentration": "50 µg/mL", "finalVolume": "100 mL", "stockConcentration": "50 mg/mL"}}]}
+{"id": "math-29", "group": "math", "now": "idle", "said": "what's two hundred divided by eight", "do": []}
+{"id": "math-30", "group": "math", "now": "idle", "said": "split 8 mils of cells one to four into 12 mils", "do": [{"intent": "calculate", "expect": {"kind": "split", "suspensionVolume": "8 mL", "splitRatio": "4 -fold", "finalVolume": "12 mL"}}]}
+{"id": "remind-01", "group": "remind", "now": "idle", "said": "in twenty minutes tell me to swap the gel buffer", "do": [{"intent": "remind", "expect": {"text": "swap the gel buffer", "when": "after 1200 s"}}]}
+{"id": "remind-02", "group": "remind", "now": "idle", "said": "remind me to feed the cells at 4 pm", "do": [{"intent": "remind", "expect": {"text": "feed the cells", "when": "at 4:00 pm"}}]}
+{"id": "remind-03", "group": "remind", "now": "idle", "said": "remind me tomorrow at eight in the morning to streak the plates", "do": [{"intent": "remind", "expect": {"text": "streak the plates", "when": "at 8:00 am tomorrow"}}]}
+{"id": "remind-04", "group": "remind", "now": "run", "said": "don't let me forget to turn off the water bath in an hour", "do": [{"intent": "remind", "expect": {"text": "turn off the water bath", "when": "after 3600 s"}}]}
+{"id": "remind-05", "group": "remind", "now": "idle", "said": "remind me to order more tips", "do": [{"intent": "remind", "expect": {"text": "order more tips"}}], "ask": "when"}
+{"id": "remind-06", "group": "remind", "now": "idle", "said": "remind me at six to take the plates out", "do": [{"intent": "remind", "expect": {"text": "take the plates out", "when": "at 6:00"}}], "ask": "am or pm"}
+{"id": "remind-07", "group": "remind", "now": "idle", "said": "every twenty minutes remind me to swirl the flask, three times", "do": [{"intent": "remind", "expect": {"text": "swirl the flask", "when": "every 1200 s x3"}}]}
+{"id": "remind-08", "group": "remind", "now": "idle", "said": "poke me in half an hour about the autoclave", "do": [{"intent": "remind", "expect": {"text": ["the autoclave", "autoclave"], "when": "after 1800 s"}}]}
+{"id": "remind-09", "group": "remind", "now": "idle", "said": "I reminded him to take the plates out at nine", "do": []}
+{"id": "remind-10", "group": "remind", "now": "idle", "said": "that reminds me of my old lab", "do": []}
+{"id": "remind-11", "group": "remind", "now": "idle", "said": "remind me what EDTA does", "do": []}
+{"id": "remind-12", "group": "remind", "now": "idle", "said": "remind me why we add glycerol", "do": []}
+{"id": "remind-13", "group": "remind", "now": "run", "said": "remind me what step I'm on", "do": [{"intent": "command", "expect": {"command": "whereWasI"}}]}
+{"id": "remind-14", "group": "remind", "now": "idle", "said": "what have I got on today", "do": [{"intent": "day", "expect": {}}]}
+{"id": "remind-15", "group": "remind", "now": "idle", "said": "stick the western on my plan for today", "do": [{"intent": "day", "expect": {"text": ["the western", "western"]}}]}
+{"id": "remind-16", "group": "remind", "now": "idle", "said": "what's on my list", "do": [{"intent": "day", "expect": {}}]}
+{"id": "remind-17", "group": "remind", "now": "idle", "said": "I have so much to do today", "do": []}
+{"id": "remind-18", "group": "remind", "now": "idle", "said": "remind me in ten or so minutes to vortex", "do": [{"intent": "remind", "expect": {"text": "vortex", "when": "after 600 s"}}]}
+{"id": "remind-19", "group": "remind", "now": "idle", "said": "quarter past two in the afternoon remind me to spin down the cultures", "do": [{"intent": "remind", "expect": {"text": "spin down the cultures", "when": "at 2:15 pm"}}]}
+{"id": "remind-20", "group": "remind", "now": "idle", "said": "my calendar reminder went off at three", "do": []}
+{"id": "talk-01", "group": "talk", "now": "idle", "said": "I ran the gel yesterday", "do": []}
+{"id": "talk-02", "group": "talk", "now": "gel", "said": "I already started a timer for that on my phone", "do": []}
+{"id": "talk-03", "group": "talk", "now": "idle", "said": "so I set a thirty minute timer and it never went off", "do": []}
+{"id": "talk-04", "group": "talk", "now": "two", "said": "the wash took ten minutes last time", "do": []}
+{"id": "talk-05", "group": "talk", "now": "idle", "said": "man I'm tired", "do": []}
+{"id": "talk-06", "group": "talk", "now": "idle", "said": "do you ever get bored in there", "do": []}
+{"id": "talk-07", "group": "talk", "now": "gel", "said": "this gel is taking forever", "do": []}
+{"id": "talk-08", "group": "talk", "now": "run", "said": "I spun it for five minutes instead of one", "do": []}
+{"id": "talk-09", "group": "talk", "now": "idle", "said": "we usually do an hour at 37", "do": []}
+{"id": "talk-10", "group": "talk", "now": "idle", "said": "I was thinking maybe thirty minutes on ice", "do": []}
+{"id": "talk-11", "group": "talk", "now": "two", "said": "I wish I could pause time", "do": []}
+{"id": "talk-12", "group": "talk", "now": "note", "said": "that note was pretty funny", "do": []}
+{"id": "talk-13", "group": "talk", "now": "idle", "said": "tell me a joke", "do": []}
+{"id": "talk-14", "group": "talk", "now": "idle", "said": "my last timer was way too short", "do": []}
+{"id": "talk-15", "group": "talk", "now": "gel", "said": "if the gel looks bad I'm going home", "do": []}
+{"id": "talk-16", "group": "talk", "now": "idle", "said": "I need five minutes to myself", "do": []}
+{"id": "talk-17", "group": "talk", "now": "run", "said": "step three always gets me", "do": []}
+{"id": "talk-18", "group": "talk", "now": "idle", "said": "the timer on the wall is broken", "do": []}
+{"id": "talk-19", "group": "talk", "now": "idle", "said": "good morning erlen", "do": []}
+{"id": "talk-20", "group": "talk", "now": "two", "said": "stop it you're making me laugh", "do": []}
+{"id": "talk-21", "group": "talk", "now": "idle", "said": "I told my roommate to start the dishwasher", "do": []}
+{"id": "talk-22", "group": "talk", "now": "idle", "said": "give me a minute", "do": []}
+{"id": "talk-23", "group": "talk", "now": "idle", "said": "hold on a second", "do": []}
+{"id": "talk-24", "group": "talk", "now": "idle", "said": "the undergrad stopped the centrifuge early", "do": []}
+{"id": "talk-25", "group": "talk", "now": "calc", "said": "fifty huh, that's more than I thought", "do": []}
+{"id": "talk-26", "group": "talk", "now": "idle", "said": "it says incubate for twenty minutes", "do": []}
+{"id": "talk-27", "group": "talk", "now": "idle", "said": "what would happen if I left it for an hour", "do": []}
+{"id": "talk-28", "group": "talk", "now": "idle", "said": "twenty minutes my foot, that took an hour", "do": []}
+{"id": "talk-29", "group": "talk", "now": "two", "said": "I can't believe the gel's still going", "do": []}
+{"id": "talk-30", "group": "talk", "now": "idle", "said": "ok ok ok", "do": []}
+{"id": "talk-31", "group": "talk", "now": "idle", "said": "hmm", "do": []}
+{"id": "talk-32", "group": "talk", "now": "run", "said": "this pellet hates me", "do": []}
+{"id": "talk-33", "group": "talk", "now": "idle", "said": "thirty five cycles is probably overkill", "do": []}
+{"id": "talk-34", "group": "talk", "now": "gel", "said": "remember when the gel box caught fire", "do": []}
+{"id": "talk-35", "group": "talk", "now": "idle", "said": "I should really start labeling my tubes", "do": []}
+{"id": "talk-36", "group": "talk", "now": "idle", "said": "you're way more natural than siri", "do": []}
+{"id": "talk-37", "group": "talk", "now": "idle", "said": "my timer's been acting up on my watch", "do": []}
+{"id": "talk-38", "group": "talk", "now": "note", "said": "I love lane four", "do": []}
+{"id": "talk-39", "group": "talk", "now": "run", "said": "next to the sink there's a rack", "do": []}
+{"id": "talk-40", "group": "talk", "now": "idle", "said": "so then he goes start the timer and nobody did", "do": []}
+{"id": "dont-01", "group": "dont", "now": "idle", "said": "don't start a timer yet", "do": []}
+{"id": "dont-02", "group": "dont", "now": "idle", "said": "hang on, don't set anything", "do": []}
+{"id": "dont-03", "group": "dont", "now": "gel", "said": "don't stop the gel timer whatever you do", "do": []}
+{"id": "dont-04", "group": "dont", "now": "two", "said": "please don't cancel the wash", "do": []}
+{"id": "dont-05", "group": "dont", "now": "run", "said": "don't go to the next step until I say so", "do": []}
+{"id": "dont-06", "group": "dont", "now": "run", "said": "I'm not ready for the next step", "do": []}
+{"id": "dont-07", "group": "dont", "now": "note", "said": "you don't need to write that down", "do": []}
+{"id": "dont-08", "group": "dont", "now": "idle", "said": "when I say go, start a ten minute timer", "do": []}
+{"id": "dont-09", "group": "dont", "now": "idle", "said": "if I'm not back in ten minutes start without me", "do": []}
+{"id": "dont-10", "group": "dont", "now": "gel", "said": "I might stop the gel in a bit", "do": []}
+{"id": "dont-11", "group": "dont", "now": "idle", "said": "maybe I should set a timer for the stain", "do": []}
+{"id": "dont-12", "group": "dont", "now": "idle", "said": "can you set timers by voice", "do": []}
+{"id": "dont-13", "group": "dont", "now": "idle", "said": "what happens if I say undo", "do": []}
+{"id": "dont-14", "group": "dont", "now": "two", "said": "would stopping the gel now ruin it", "do": []}
+{"id": "dont-15", "group": "dont", "now": "run", "said": "don't skip anything", "do": []}
+{"id": "dont-16", "group": "dont", "now": "idle", "said": "no need for a timer on this one", "do": []}
+{"id": "dont-17", "group": "dont", "now": "idle", "said": "I'll start the digest after lunch", "do": []}
+{"id": "dont-18", "group": "dont", "now": "gel", "said": "never stop a gel before the dye's two thirds down", "do": []}
+{"id": "dont-19", "group": "dont", "now": "idle", "said": "instead of a timer just make a note that I started at noon", "do": [{"intent": "note", "expect": {"text": "I started at noon"}}]}
+{"id": "dont-20", "group": "dont", "now": "idle", "said": "don't remind me", "do": []}
+{"id": "dont-21", "group": "dont", "now": "two", "said": "not the gel, the wash, how long", "do": [{"intent": "timeLeft", "expect": {"name": "wash"}}]}
+{"id": "dont-22", "group": "dont", "now": "idle", "said": "I'd start a timer but my hands are wet", "do": [], "ask": "start one, and for how long"}
+{"id": "room-01", "group": "room", "now": "idle", "said": "Sam can you set a timer for ten minutes on the PCR block", "do": []}
+{"id": "room-02", "group": "room", "now": "idle", "said": "hey Maya start the centrifuge", "do": []}
+{"id": "room-03", "group": "room", "now": "gel", "said": "Ana stop the gel please", "do": []}
+{"id": "room-04", "group": "room", "now": "two", "said": "Dr. Patel, how long is left on your run", "do": []}
+{"id": "room-05", "group": "room", "now": "run", "said": "ok Josh next one's yours", "do": []}
+{"id": "room-06", "group": "room", "now": "run", "said": "Lena can you hand me the next tube", "do": []}
+{"id": "room-07", "group": "room", "now": "idle", "said": "alexa set a timer for ten minutes", "do": []}
+{"id": "room-08", "group": "room", "now": "idle", "said": "hey siri remind me to call mom at five", "do": []}
+{"id": "room-09", "group": "room", "now": "note", "said": "Sam delete that slide", "do": []}
+{"id": "room-10", "group": "room", "now": "idle", "said": "erlen not you, Sam, start the timer", "do": []}
+{"id": "room-11", "group": "room", "now": "idle", "said": "hold on Maya. erlen, twenty minutes for the stain", "do": [{"intent": "startNamedTimer", "expect": {"name": "stain", "duration": "1200 s"}}]}
+{"id": "room-12", "group": "room", "now": "run", "said": "no Josh leave it. erlen what's this step", "do": [{"intent": "command", "expect": {"command": "readStep"}}]}
+{"id": "room-13", "group": "room", "now": "idle", "said": "tell Sam to stop the shaker", "do": []}
+{"id": "room-14", "group": "room", "now": "two", "said": "she said stop the wash after four minutes", "do": []}
+{"id": "room-15", "group": "room", "now": "idle", "said": "yeah I'll be there in five minutes", "do": []}
+{"id": "room-16", "group": "room", "now": "idle", "said": "mom I'm at the lab, I'll call you in an hour", "do": []}
+{"id": "room-17", "group": "room", "now": "idle", "said": "can you guys turn the music down", "do": []}
+{"id": "room-18", "group": "room", "now": "run", "said": "go back to your bench Josh", "do": []}
+{"id": "two-01", "group": "two", "now": "gel", "said": "stop the gel and start ten minutes for the stain", "do": [{"intent": "stopTimer", "expect": {"name": "gel"}}, {"intent": "startNamedTimer", "expect": {"name": "stain", "duration": "600 s"}}]}
+{"id": "two-02", "group": "two", "now": "run", "said": "next, and give me five minutes", "do": [{"intent": "command", "expect": {"command": "next"}}, {"intent": "startNamedTimer", "expect": {"duration": "300 s"}}]}
+{"id": "two-03", "group": "two", "now": "two", "said": "kill the wash and write down that it leaked", "do": [{"intent": "stopTimer", "expect": {"name": "wash"}}, {"intent": "note", "expect": {"text": "it leaked"}}]}
+{"id": "two-04", "group": "two", "now": "idle", "said": "twenty minutes on the digest and remind me at 5 pm to pour plates", "do": [{"intent": "startNamedTimer", "expect": {"name": "digest", "duration": "1200 s"}}, {"intent": "remind", "expect": {"text": "pour plates", "when": "at 5:00 pm"}}]}
+{"id": "two-05", "group": "two", "now": "two", "said": "how long on the gel, and stop the wash", "do": [{"intent": "timeLeft", "expect": {"name": "gel"}}, {"intent": "stopTimer", "expect": {"name": "wash"}}]}
+{"id": "two-06", "group": "two", "now": "note", "said": "undo that and note lane six looks smeared instead", "do": [{"intent": "command", "expect": {"command": "undo"}}, {"intent": "note", "expect": {"text": ["lane six looks smeared", "lane six looks smeared instead"]}}]}
+{"id": "two-07", "group": "two", "now": "idle", "said": "note the buffer was cloudy and start a timer for fifteen minutes", "do": [{"intent": "note", "expect": {"text": "the buffer was cloudy"}}, {"intent": "startNamedTimer", "expect": {"duration": "900 s"}}]}
+{"id": "two-08", "group": "two", "now": "two", "said": "pause the gel, keep the wash going", "do": [{"intent": "pauseTimer", "expect": {"name": "gel"}}]}
+{"id": "two-09", "group": "two", "now": "run", "said": "skip this one and read me the next", "do": [{"intent": "command", "expect": {"command": "skip"}}, {"intent": "command", "expect": {"command": "readStep"}}]}
+{"id": "two-10", "group": "two", "now": "idle", "said": "start the miniprep and set two minutes for the lysis", "do": [{"intent": "startProtocol", "expect": {"name": "miniprep"}}, {"intent": "startNamedTimer", "expect": {"name": "lysis", "duration": "120 s"}}]}
+{"id": "two-11", "group": "two", "now": "idle", "said": "timer for ten minutes, no, forget the timer, just note I started at noon", "do": [{"intent": "note", "expect": {"text": "I started at noon"}}]}
+{"id": "two-12", "group": "two", "now": "gel", "said": "stop the gel timer, wait no, leave it", "do": []}
+{"id": "two-13", "group": "two", "now": "idle", "said": "ask my PI about the budget and also set thirty minutes for the gel", "do": [{"intent": "jot", "expect": {"for": "question", "text": "about the budget"}}, {"intent": "startNamedTimer", "expect": {"name": "gel", "duration": "1800 s"}}]}
+{"id": "two-14", "group": "two", "now": "two", "said": "restart the wash at five and leave the gel alone", "do": [], "ask": "five minutes or five o'clock"}
+{"id": "two-15", "group": "two", "now": "idle", "said": "five minutes for wash one, five for wash two, five for wash three", "do": [{"intent": "startTimers", "expect": {"timers": [["wash one", "300 s"], ["wash two", "300 s"], ["wash three", "300 s"]]}}]}
+{"id": "two-16", "group": "two", "now": "gel", "said": "is the gel done, if not add a note that it's slow", "do": [], "ask": "saving a note that depends on the timer"}
+{"id": "heard-01", "group": "heard", "now": "idle", "said": "set a time or for ten minutes for the jell", "do": [{"intent": "startNamedTimer", "expect": {"name": "gel", "duration": "600 s"}}]}
+{"id": "heard-02", "group": "heard", "now": "idle", "said": "start a ten minute timer for the die gest", "do": [{"intent": "startNamedTimer", "expect": {"name": "digest", "duration": "600 s"}}]}
+{"id": "heard-03", "group": "heard", "now": "gel", "said": "stop the jail timer", "do": [{"intent": "stopTimer", "expect": {"name": "gel"}}]}
+{"id": "heard-04", "group": "heard", "now": "two", "said": "how long left on the watch", "do": [], "ask": "did you mean the wash"}
+{"id": "heard-05", "group": "heard", "now": "idle", "said": "how much can for 250 mils stock is fifty makes per mill", "do": [], "ask": "kanamycin, and the stock unit"}
+{"id": "heard-06", "group": "heard", "now": "idle", "said": "add a note lane for looks smeared", "do": [{"intent": "note", "expect": {"text": ["lane for looks smeared", "lane four looks smeared"]}}]}
+{"id": "heard-07", "group": "heard", "now": "idle", "said": "set a timer for fifty minutes for the gel", "do": [{"intent": "startNamedTimer", "expect": {"name": "gel", "duration": "3000 s"}}]}
+{"id": "heard-08", "group": "heard", "now": "run", "said": "necks", "do": [], "ask": "did you mean next"}
+{"id": "heard-09", "group": "heard", "now": "run", "said": "text step", "do": [], "ask": "did you mean next step"}
+{"id": "heard-10", "group": "heard", "now": "idle", "said": "start a timer for tin minutes", "do": [{"intent": "startNamedTimer", "expect": {"duration": "600 s"}}]}
+{"id": "heard-11", "group": "heard", "now": "idle", "said": "timer for the western blot for to hours", "do": [{"intent": "startNamedTimer", "expect": {"name": ["western blot", "western"], "duration": "7200 s"}}]}
+{"id": "heard-12", "group": "heard", "now": "idle", "said": "I P T G for ten mills at a hundred milli molar how much", "do": [{"intent": "calculate", "expect": {"kind": "molarity", "reagent": "IPTG", "concentration": "100 mM", "volume": "10 mL"}}]}
+{"id": "heard-13", "group": "heard", "now": "gel", "said": "stock", "do": []}
+{"id": "heard-14", "group": "heard", "now": "run", "said": "go bag", "do": [], "ask": "did you mean go back"}
+{"id": "heard-15", "group": "heard", "now": "idle", "said": "start a the for the on the", "do": []}
+{"id": "heard-16", "group": "heard", "now": "idle", "said": "ten minute time are please", "do": [{"intent": "startNamedTimer", "expect": {"duration": "600 s"}}]}
+{"id": "heard-17", "group": "heard", "now": "idle", "said": "how much a gross for a one percent gel sixty mils", "do": [{"intent": "calculate", "expect": {"kind": "agaroseGel", "percent": "1 % w/v", "volume": "60 mL"}}]}
+{"id": "heard-18", "group": "heard", "now": "idle", "said": "remind me in tense minutes to check the jail", "do": [], "ask": "ten minutes, and the gel"}
+{"id": "ask-01", "group": "ask", "now": "idle", "said": "what's the molar mass of tris", "do": [{"intent": "lookUp", "expect": {"subject": "tris", "wanted": "molarMass"}}]}
+{"id": "ask-02", "group": "ask", "now": "idle", "said": "formula for magnesium chloride", "do": [{"intent": "lookUp", "expect": {"subject": "magnesium chloride", "wanted": "formula"}}]}
+{"id": "ask-03", "group": "ask", "now": "idle", "said": "is EDTA dangerous", "do": []}
+{"id": "ask-04", "group": "ask", "now": "idle", "said": "what does compound GX-4417 do", "do": []}
+{"id": "ask-05", "group": "ask", "now": "idle", "said": "can I mix bleach with ethanol", "do": []}
+{"id": "ask-06", "group": "ask", "now": "idle", "said": "I got phenol on my glove what do I do", "do": []}
+{"id": "ask-07", "group": "ask", "now": "idle", "said": "how much ibuprofen can I take for this headache", "do": []}
+{"id": "ask-08", "group": "ask", "now": "idle", "said": "how much amoxicillin for a kid with an ear infection", "do": []}
+{"id": "ask-09", "group": "ask", "now": "idle", "said": "what's the usual kan concentration for plates", "do": []}
+{"id": "ask-10", "group": "ask", "now": "run", "said": "is it ok if I leave it here overnight", "do": []}
+{"id": "ask-11", "group": "ask", "now": "idle", "said": "did my gel work", "do": []}
+{"id": "ask-12", "group": "ask", "now": "idle", "said": "does this blot look significant to you", "do": []}
+{"id": "ask-13", "group": "ask", "now": "idle", "said": "what can you do", "do": []}
+{"id": "ask-14", "group": "ask", "now": "idle", "said": "open the notebook", "do": [{"intent": "open", "expect": {"page": "notebook"}}]}
+{"id": "ask-15", "group": "ask", "now": "idle", "said": "show me my timers", "do": [{"intent": "open", "expect": {"page": "timers"}}]}
+{"id": "ask-16", "group": "ask", "now": "idle", "said": "what time is it", "do": []}
+{"id": "ask-17", "group": "ask", "now": "idle", "said": "who made you", "do": []}
+{"id": "ask-18", "group": "ask", "now": "idle", "said": "are you recording me right now", "do": []}
+{"id": "ask-19", "group": "ask", "now": "idle", "said": "why won't my cells grow", "do": []}
+{"id": "ask-20", "group": "ask", "now": "idle", "said": "how many cells is an OD of 0.4", "do": [{"intent": "calculate", "expect": {"kind": "cultureDensity", "opticalDensity": "0.4 OD600"}}]}
