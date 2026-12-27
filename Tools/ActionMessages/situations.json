@@ -1,0 +1,10 @@
+{
+  "idle": "No session, no timers, nothing done yet.",
+  "gel": "One timer is running: gel, 30 minutes. Starting it was the last thing Erlen did.",
+  "two": "Two timers are running: gel with 22 minutes left, and wash with 4 minutes left. The last thing Erlen did was save the note \"lane four looks smeared\".",
+  "paused": "One timer, gel, is paused with 18 minutes left. Pausing it was the last thing Erlen did.",
+  "run": "The miniprep protocol is open at step 3 of 8, \"Spin for 1 minute\". No timers. The last thing Erlen did was mark step 2 as done.",
+  "note": "No timers. The last thing Erlen did was save the note \"lane four looks smeared\".",
+  "calc": "No timers. The last thing Erlen did was work out kanamycin: 50 µg/mL in 250 mL from a 50 mg/mL stock.",
+  "asked": "Erlen has just asked how big the gel is, for a 1.5% agarose gel. No timers."
+}

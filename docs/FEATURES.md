@@ -2,7 +2,7 @@
 
 The goal is an app that is useful for a full day in the lab and fun to use. This list adds
 to `docs/PLAN.md`. It does not replace the stages or loosen any rule in `CLAUDE.md`: no
-network, no accounts, on-device speech, no clinical guidance.
+network except a model download the person asks for, no accounts, on-device speech, no clinical guidance.
 
 `docs/PLAN.md` decides which phase each feature is in. Items for phase 1 are marked
 [phase 1] here. Everything else is phase 0.
