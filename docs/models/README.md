@@ -75,9 +75,10 @@ It is not an open source license. Erlen's own code stays MIT.
 
 - We may ship the models and our add-ons, in a free or a paid app, while we make less than
   $10 million a year (section 5).
-- A company with $10 million a year or more has no license for commercial use, and that includes its
-  staff using Erlen for work. Research that is not commercial is not limited.
-- If we pass on the models or our add-ons, we have to include the license, keep Liquid AI's notices and say which files we changed (section 4).
+- The same limit applies to a company that uses the models itself, by its own revenue (section 5b).
+  That is between the company and Liquid AI. Research that is not commercial is not limited.
+- If we pass on the models or our add-ons, we have to include the license, keep Liquid AI's notices
+  and say which files we changed (section 4).
 - We may name Liquid AI to say where the models come from, and no more than that (section 7).
 
 This is a reading of the text, not legal advice.
@@ -94,10 +95,11 @@ This is a reading of the text, not legal advice.
 > - Changed by us: `lfm25-actions.gguf` and `lfm3-actions.gguf` are our own add-ons, trained on top of
 >   the models.
 
-### Line for the page where people pick a model
+### What people are told
 
-> Working for a company that makes $10 million or more a year? Liquid AI's license doesn't cover using
-> its models for that work. Pick No AI or Apple's.
+Decided by the user on 27 December 2026: the app doesn't ask where someone works, shows no warning about
+company size, and offers the Liquid models to everyone. The license doesn't tell us to ask. It can be
+read from the download and from Credits, so anyone it affects can find it.
 
 ## To check on the Mac
 
