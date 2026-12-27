@@ -20,17 +20,17 @@ so this page is a draft to work from. Nothing here is built.
 This is about Apple's language model. Turning speech into text is still Apple's speech recognition, on
 the phone.
 
-## This changes the rule about the network
+## The network rule
 
-`CLAUDE.md` says that phases 0 and 1 make zero network calls, and `README.md` tells people the same.
-A download breaks both. They have to change before the download is merged. Proposed wording, to be
-confirmed by the user:
+`CLAUDE.md`, `README.md`, `PLAN.md` and `FEATURES.md` now allow this download and nothing else. The user
+said yes on 27 December 2026, as long as it stays private. For the download that means:
 
-> The app makes one kind of network call: it downloads a model when the person asks for it. Nothing
-> about the person, and nothing they say or save, is sent. Everything else works offline.
-
-`PLAN.md`, the sign "On this phone, works offline" and the App Store privacy answers need a look too.
-The sign stays true for listening and answering.
+- No account, no identifier and no token. The request asks for a file and carries nothing else of ours.
+- Hugging Face sees the person's IP address, as with any download. The app says where the file comes
+  from before it starts.
+- When the download is built, change "makes no network calls today" in `README.md`, and check the sign
+  "On this phone, works offline" and the App Store privacy answers. The sign stays true for listening
+  and answering.
 
 ## How it should behave (proposed)
 

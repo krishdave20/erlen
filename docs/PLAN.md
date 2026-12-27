@@ -46,7 +46,8 @@ decides whether the app feels like magic or like a broken toy.
 - Phase 1.5: optional accounts, friends and protocol sharing.
 - Phase 2: a Mac desk companion to the phone, for one person.
 
-Phases 0 and 1 are local only: no network calls, no accounts. `docs/FEATURES.md` has the
+Phases 0 and 1 are local only: no accounts, and no network calls except a model download the person
+asks for. `docs/FEATURES.md` has the
 details for each feature named below.
 
 ## Phase 0: iOS, my lab version
@@ -132,7 +133,8 @@ what was actually made, not just the answer.
   run, spoken notes, corrections
 - Tap any entry to edit a misheard word
 - Export to markdown, CSV, and PDF
-- Storage is SwiftData, local to the device. Phases 0 and 1 make no network calls at all.
+- Storage is SwiftData, local to the device. In phases 0 and 1 the only
+  network call is a model download the person asks for.
 
 ## Phase 1: ready for other people
 

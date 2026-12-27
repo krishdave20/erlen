@@ -10,8 +10,10 @@ lifecycle, Combine, or Swift concurrency idioms.
 
 ## Non-negotiables
 
-- Phases 0 and 1 make zero network calls. No analytics, no crash reporting, no remote config.
-  If a dependency needs the network, do not add it.
+- Phases 0 and 1 make one kind of network call: the app downloads a language model when the person
+  asks for it. Nothing about the person, and nothing they say or save, is sent. Everything else
+  works offline. No analytics, no crash reporting, no remote config. If a dependency needs the
+  network, do not add it. See `docs/models/README.md`.
 - Speech recognition is on device only: `requiresOnDeviceRecognition = true`. Never fall
   back to server recognition, even if accuracy is worse.
 - No accounts, no sync, no backend in phases 0 and 1.

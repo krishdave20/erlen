@@ -28,7 +28,9 @@ session that exports to markdown, CSV, or PDF.
 
 ## Privacy
 
-Speech recognition runs on the device. The app makes no network calls.
+Speech recognition runs on the device. What you say and save stays
+on your phone. The app makes no network calls today. The only one planned is downloading a language
+model, and only if you ask for it.
 An account is optional and stays on the phone: no sign-in, no email and no password.
 Your session data stays on your phone until you export it.
 
