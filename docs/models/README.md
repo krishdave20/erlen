@@ -1,7 +1,8 @@
 # The on-device models
 
 Decided by the user on 27 December 2026. The app code for this is on branches that are not merged yet,
-so this page is a draft to work from. Nothing here is built.
+so this page is a draft to work from. The download itself is written, but not compiled, tested or
+connected to anything. See "What is written".
 
 ## What was decided
 
@@ -35,7 +36,7 @@ said yes on 27 December 2026, as long as it stays private. For the download that
 ## How it should behave (proposed)
 
 - Nothing downloads without a tap. The size shows before it starts.
-- It waits for Wi-Fi unless the person allows mobile data.
+- It waits for Wi-Fi. There is no choice for mobile data.
 - Onboarding goes on while it downloads. Until the model is ready, Erlen uses the fixed rules.
 - A download can be stopped and picks up where it left off. If there is not enough space, the app says
   so before it starts.
@@ -55,6 +56,37 @@ said yes on 27 December 2026, as long as it stays private. For the download that
 
 Suggested: Hugging Face for the models, and the add-ons inside the app if they are small. Their size
 still has to be checked.
+
+## What is written
+
+New files only, so they don't touch the unmerged code. They were written without a Swift compiler, so
+expect to fix a line or two. Nothing opens them yet, so nobody can reach the download in the app.
+
+- `Core/Storage/ModelFiles`: which files there are, and the store that checks, keeps and deletes them.
+- `Features/ModelDownload`: the download, the row for Settings and the questions for onboarding.
+  `BackgroundFetcher.swift` is the only file with network code.
+- `Resources/Models.xcstrings`: the words. New copy, to be read by the user.
+- `BenchsideTests/ModelDownload`: tests that never use the network.
+- `Resources/PrivacyInfo.xcprivacy`: says that the app checks for free space.
+
+To connect it, on the branch with the models:
+
+1. Build, and run the tests in `BenchsideTests/ModelDownload`.
+2. Run `sh Tools/model-facts.sh Benchside/Resources/Models`. It compares our model files with Liquid
+   AI's and prints a `proof` for each. Put those into `ModelFile.swift`. Until then the app says
+   "Can't be downloaded yet."
+3. Add "Models" to `Copy.tables`.
+4. In `BenchsideApp`, make one `ModelDownloads(fetcher: BackgroundFetcher())`, and call `catchUp()` at
+   launch. There must be only one.
+5. Give the engine the downloaded files: `LocalMind(find: ModelStore.standard.find)`. It looks in the
+   app first, so the add-ons can stay there. Use `onArrival` to load a model when it arrives.
+6. In `ErlenAIPicker`, put a `ModelDownloadRow` under each Liquid model. Its list now hides models
+   without a file, and has to show them.
+7. In onboarding, use `ModelOffer` in place of the picker, and save the pick with
+   `ErlenAI(rawValue: pick.rawValue)`.
+8. Take the model files out of `Resources/Models`, but leave the add-ons.
+9. Try it on a phone: lock it halfway, close the app halfway, turn Wi-Fi off, and ask Erlen something in
+   airplane mode afterwards.
 
 ## What has to change in the unmerged code
 
